@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+matplotlib
+scikit-image>=0.19
+pooch
+pydicom
+tabulate
+pytest
